@@ -1,4 +1,5 @@
 ## Proyecto Vinilos
+## Equipo 17
 ### Integrantes
 
 | Nombre          | Correo                    |
