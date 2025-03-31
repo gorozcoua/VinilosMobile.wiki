@@ -1,6 +1,6 @@
 #### Incepción
 * [Incepción](Incepción)
-* [Historias de Usuario](historias_usuario)
+* [Historias de Usuario](Historias-de-Usuario)
 -------------
 #### Sprint 1
 * [Sprint 1](Sprint-1)
