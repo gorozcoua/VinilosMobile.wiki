@@ -1,3 +1,3 @@
-Modelo de navegación.
+Modelo funcional proyectado.
 
-![image](https://github.com/user-attachments/assets/8cfa1bcb-92ac-4b31-a2b1-b8c07787e3f8)
+![image](https://github.com/user-attachments/assets/2f3b01c2-2698-4e25-9043-6b2b93772ab4)
