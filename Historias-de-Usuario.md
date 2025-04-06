@@ -9,7 +9,7 @@
 | [**HU007**](HU007)      | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | Jhoan Sarmiento | Jhoan Sarmiento|
 | [**HU008**](HU008)      | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Jhoan Sarmiento | Jhoan Sarmiento|
 | [**HU009**](HU009)    | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | Diego Niño | Diego Niño|
-| [**HU010**](HU0109)    | Agregar artistas favoritos| Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios  conozcan mis gustos musicales | Diego Niño | Diego Niño|
+| [**HU010**](HU010)    | Agregar artistas favoritos| Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios  conozcan mis gustos musicales | Diego Niño | Diego Niño|
 
 ### Revisión
 | Criterio      | Comentario                                        | Realizado por         |
