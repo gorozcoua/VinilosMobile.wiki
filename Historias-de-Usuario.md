@@ -4,10 +4,10 @@
 |  [**HU002**](HU002)     | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la informacion sobre él | Juan Manuel Bermúdez	| Gerardo Orozco | 
 | [**HU003**](HU003) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan| Gerardo Orozco | Juan Manuel Bermúdez|
 | [**HU004**](HU004)  | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar informacion sobre él| Gerardo Orozco | Juan Manuel Bermúdez|
-| HU005    | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Daniel Felipe Urrego | Jhoan Sarmiento|
-| HU006    | Consultar la informacion detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Daniel Felipe Urrego | Jhoan Sarmiento|
-| HU007    | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | Jhoan Sarmiento | Jhoan Sarmiento|
-| HU008    | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Jhoan Sarmiento | Jhoan Sarmiento|
+| [**HU005**](HU005)     | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Daniel Felipe Urrego | Jhoan Sarmiento|
+| [**HU006**](HU006)     | Consultar la informacion detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Daniel Felipe Urrego | Jhoan Sarmiento|
+| [**HU007**](HU007)      | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | Jhoan Sarmiento | Jhoan Sarmiento|
+| [**HU008**](HU008)      | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Jhoan Sarmiento | Jhoan Sarmiento|
 | [**HU009**](HU009)    | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | Diego Niño | Diego Niño|
 | [**HU010**](HU0109)    | Agregar artistas favoritos| Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios  conozcan mis gustos musicales | Diego Niño | Diego Niño|
 
