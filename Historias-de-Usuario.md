@@ -8,8 +8,8 @@
 | [**HU006**](HU006)     | Consultar la informacion detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Daniel Felipe Urrego | Jhoan Sarmiento|
 | [**HU007**](HU007)      | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | Jhoan Sarmiento | Daniel Felipe Urrego|
 | [**HU008**](HU008)      | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Jhoan Sarmiento | Daniel Felipe Urrego|
-| [**HU009**](HU009)    | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | Diego Niño | Diego Niño|
-| [**HU010**](HU010)    | Agregar artistas favoritos| Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios  conozcan mis gustos musicales | Diego Niño | Diego Niño|
+| [**HU009**](HU009)    | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | Diego Niño | Jhoan Sarmiento|
+| [**HU010**](HU010)    | Agregar artistas favoritos| Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios  conozcan mis gustos musicales | Diego Niño | Jhoan Sarmiento|
 
 ### Revisión
 | Criterio      | Comentario                                        | Realizado por         |
