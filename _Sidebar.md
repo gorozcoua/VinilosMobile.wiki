@@ -3,7 +3,7 @@
 * [Historias de Usuario](Historias-de-Usuario)
 
 #### Documentación proyecto
-* [GUI]()
+* [GUI UI/UX]()
 -------------
 #### Sprint 1
 * [Sprint 1](Sprint-1)
