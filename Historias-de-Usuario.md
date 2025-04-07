@@ -11,12 +11,4 @@
 | [**HU009**](HU009)    | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | Diego Niño | Jhoan Sarmiento|
 | [**HU015**](HU015)    | Agregar artistas favoritos| Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios  conozcan mis gustos musicales | Diego Niño | Daniel Felipe Urrego|
 
-### Revisión
-| Criterio      | Comentario                                        | Realizado por         |
-|---------------|---------------------------------------------------|-----------------------|
-| Forma         |  | |
-| Completo      |  | |
-| Consistente   |  | |
-| Independiente |  | |
-
 
