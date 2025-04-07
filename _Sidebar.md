@@ -8,7 +8,7 @@
 #### Sprint 1
 * [Sprint 1](Sprint-1)
 #### Reuniones
-* [Evidencia reuniones](meetings_capture)
+* [Evidencia reuniones](Evidencia-reuniones)
 -------------
 #### Sprint 2
 * [Sprint 2](Sprint-2)
